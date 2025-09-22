@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      .bmiBg {
+        background-image: url("./images/tpnCherryMd.jpg");
+        background-size: cover;
+        background-position: center;
+      }
+      .bgbutton{
+        background-color: rgba(199, 13, 112, 0.74);
+       
+        
+       
+      }
+      .bgbutton:hover{
+        background-color: rgba(100, 2, 54, 0.9);
+        color: white;
+        transform: translateY(-2px);
+      }
+      .Cardbg{
+        background-color: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(10px);
+        border:2px solid aliceblue;
+      }
+      label{
+        font-weight: 700;
+        font-size: 1.2rem;
+        color: #864444;}
+      
+    </style>
+  </head>
+  <body class="bmiBg">
+    <div class="app d-flex justify-content-center align-items-center vh-100">
+      <div class="container text-start bg-transparent Cardbg " style="max-width: 500px;">
+    <h1 class="text-center mb-4 textcolor ">Calculate your BMI</h1>  
+    <div class="d-flex justify-content-between">
+    <input type="text" name="" id="weight" placeholder="Weight in kg" />
+    <input type="text" placeholder="Height in cm" id="height" />
+    </div>
+    <div class="d-flex gap-4 mt-3 justify-content-around ">
+        <label for="">
+        <input type="radio" name="gender" value="male">
+        Male
+        </label>
+       
+    
+    
+         <label for="">
+        <input type="radio" name="gender" value="female">
+        Female
+        </label>
+    </div >
+    <button class="bgbutton btn w-100 py-1 mb-2" onclick="bmi()">Calculate Bmi</button>
+    <div id="result"></div>
+</div>
+
+</div>
+    </div>
+  </body>
+  <script src="/script.js"></script>
+</html>
